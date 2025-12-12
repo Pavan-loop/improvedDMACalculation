@@ -1,0 +1,9 @@
+com\nis\service\CalculateDma.class
+com\nis\model\Stock$StockBuilder.class
+com\nis\model\Stock.class
+com\nis\service\LastNTradeDate.class
+com\nis\service\DataFetcher.class
+com\nis\model\StockDma.class
+com\nis\database\DatabaseConnection.class
+com\nis\main\StocksDmaCalculation.class
+com\nis\service\HolidayFetcher.class
